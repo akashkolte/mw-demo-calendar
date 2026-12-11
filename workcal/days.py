@@ -7,7 +7,7 @@ SATURDAY = 5  # date.weekday(): Monday is 0, Sunday is 6
 
 def is_weekend(day: date) -> bool:
     """Return True for Saturday and Sunday."""
-    return day.weekday() > SATURDAY
+    return day.weekday() >= SATURDAY
 
 
 def add_business_days(start: date, days: int) -> date:
